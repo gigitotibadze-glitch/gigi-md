@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:\\\\Users\\\\gamarjoba garsiav\\\\Desktop\\\\gigi md\\\\.venv\\\\Scripts\\\\python.exe *)",
+      "Bash(rm -rf qdrant_test_orch)",
+      "Bash(\"C:\\\\Users\\\\gamarjoba garsiav\\\\Desktop\\\\gigi md\\\\.venv\\\\Scripts\\\\python.exe\" -X utf8 -u smoke_test.py)",
+      "Bash('C:\\\\Users\\\\gamarjoba garsiav\\\\Desktop\\\\gigi md\\\\.venv\\\\Scripts\\\\python.exe' -X utf8 -c ' *)"
+    ]
+  }
+}
